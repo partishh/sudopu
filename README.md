@@ -1,6 +1,8 @@
 # Sudoku Master
 
-> Industrial-grade, fully playable Sudoku web application built with React 18 + TypeScript + Vite.
+> Industrial-grade, fully playable Sudoku web application built with React 19 + TypeScript + Vite.
+
+**Live App:** https://sudopu-zeta.vercel.app
 
 ## Quick Start
 
